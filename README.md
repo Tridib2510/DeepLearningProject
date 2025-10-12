@@ -1,110 +1,76 @@
-Customer Churn Prediction Using Artificial Neural Networks (ANN)
+# Customer Churn Prediction Using Artificial Neural Networks (ANN)
 
-This repository contains an End-to-End Deep Learning project for predicting customer churn using an Artificial Neural Network (ANN). This project was completed in collaboration with Krish Naik.
+An **End-to-End Deep Learning project** for predicting **customer churn** using an **Artificial Neural Network (ANN)**. Completed in collaboration with **Krish Naik**, this project demonstrates building, training, and evaluating a deep learning model from scratch to predict which customers are likely to leave a service.  
 
-📝 Project Overview
+---
 
-Customer churn prediction is crucial for businesses to retain customers and reduce revenue loss. This project demonstrates:
+## 📌 Project Overview
 
-Data preprocessing and feature engineering
+Customer churn prediction is essential for businesses to identify high-risk customers and implement retention strategies. This project covers:
 
-Building and training an ANN model using TensorFlow/Keras
+- **Data preprocessing & feature engineering**  
+- **Building a multi-layer ANN** using **TensorFlow/Keras**  
+- **Model evaluation & visualization**  
+- **End-to-end workflow**: from raw dataset to actionable insights  
 
-Evaluating model performance using metrics like accuracy, confusion matrix, and ROC-AUC
+---
 
-An end-to-end workflow from raw data to predictive insights
+## 🗂 Dataset
 
-📂 Dataset
+The dataset contains customer information and a churn label (`Exited`). Key features include:
 
-The dataset used in this project contains customer information and churn labels. Features include:
+- **Customer demographics**: Geography, Gender, Age  
+- **Account details**: Credit Score, Balance, Tenure  
+- **Customer activity**: Number of Products, HasCrCard, IsActiveMember  
 
-Customer demographics (e.g., Geography, Gender, Age)
+**Target variable:**  
+- `Exited`: 1 if the customer churned, 0 otherwise  
 
-Account information (e.g., Credit Score, Balance, Tenure)
+> The dataset is included in the repository and is publicly available.
 
-Customer activity (e.g., Number of Products, HasCrCard, IsActiveMember)
+---
 
-The target variable is:
+## 🛠 Technologies Used
 
-Exited – indicating whether a customer has churned (1) or not (0)
+- **Programming Language**: Python 3.x  
+- **Data Manipulation & Visualization**: Pandas, NumPy, Matplotlib, Seaborn  
+- **Machine Learning & Preprocessing**: Scikit-learn  
+- **Deep Learning**: TensorFlow, Keras  
 
-Source: Public dataset used in the project, details in the notebook.
+---
 
-🛠 Technologies Used
+## 🚀 Project Workflow
 
-Python 3.x
+1. **Exploratory Data Analysis (EDA)**  
+   - Analyzed feature distributions  
+   - Identified correlations and patterns  
 
-Pandas, NumPy, Matplotlib, Seaborn (data manipulation & visualization)
+2. **Data Preprocessing**  
+   - Handled missing values and categorical variables  
+   - Applied scaling to numerical features  
 
-Scikit-learn (preprocessing & evaluation)
+3. **Model Building**  
+   - Created a multi-layer ANN with Keras  
+   - Compiled the model with `adam` optimizer and appropriate loss function  
+   - Trained the model on the dataset  
 
-TensorFlow/Keras (ANN model)
+4. **Model Evaluation**  
+   - Evaluated using Accuracy, Confusion Matrix, ROC-AUC  
+   - Fine-tuned model parameters for optimal performance  
 
-🚀 Project Steps
+5. **Predictions & Insights**  
+   - Predicted customer churn probabilities  
+   - Identified high-risk customers for retention strategies  
 
-Data Exploration & Visualization
+---
 
-Analyze feature distributions
+## 📈 Results
 
-Identify correlations and insights
+- Achieved **high accuracy** on test data  
+- Model effectively identifies customers likely to churn  
+- Provides actionable insights for business decision-making  
 
-Data Preprocessing
+---
 
-Handle categorical variables using One-Hot Encoding / Label Encoding
-
-Scale numerical features
-
-Model Building
-
-Construct a multi-layer ANN using Keras
-
-Compile and train the model with appropriate loss function and optimizer
-
-Evaluation
-
-Evaluate model using accuracy, confusion matrix, ROC-AUC
-
-Fine-tune hyperparameters to improve performance
-
-Prediction
-
-Make predictions on new customer data
-
-Identify high-risk customers for churn
-
-📈 Results
-
-Achieved high accuracy on test data
-
-Model can effectively predict churn and help businesses take proactive actions
-
-Visualization of predictions and performance metrics included in the notebook
-
-📂 Repository Structure
-ANN_Classification_Churn/
-│
-├── Churn_ANN.ipynb      # Jupyter notebook with full project workflow
-├── requirements.txt     # Required Python packages
-├── README.md            # Project description
-└── Dataset/             # Folder containing dataset files
-
-💻 How to Run
-
-Clone the repository:
-
-git clone https://github.com/Tridib2510/ANN_Classification_Churn.git
-
-
-Install dependencies:
-
-pip install -r requirements.txt
-
-
-Open the notebook Churn_ANN.ipynb and run cells sequentially.
-
-🤝 Acknowledgements
-
-Special thanks to Krish Naik for guidance and mentorship
-
-Dataset used is publicly available and cited in the notebook
+## 📂 Repository Structure
 
