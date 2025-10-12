@@ -70,7 +70,4 @@ The dataset contains customer information and a churn label (`Exited`). Key feat
 - Model effectively identifies customers likely to churn  
 - Provides actionable insights for business decision-making  
 
----
-
-## 📂 Repository Structure
 
