@@ -107,3 +107,4 @@ Open the notebook Churn_ANN.ipynb and run cells sequentially.
 Special thanks to Krish Naik for guidance and mentorship
 
 Dataset used is publicly available and cited in the notebook
+
